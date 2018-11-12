@@ -11,6 +11,11 @@
 
 ### MySQL, MariaDB
  - MAMP, Autoset등을 사용하면 MySQL이 자동으로 설치된다.
- - 두개의 데이터베이스를 생성한다.
+ - 데이터베이스 생성. 먼저 메인데이터베이스를 다음 명령어로 생성한다.
 `Create database 'test';`
+`Source TableStructure.sql`
+ - 접속권한 확인용 데이터베이스를 다음 명령어로 생성한다.
+`Create database 'login';`
+`Source member.sql';`
+
 ### 설치
