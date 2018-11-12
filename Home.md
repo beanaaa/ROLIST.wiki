@@ -10,4 +10,7 @@
 웹서버 설치에 관한 지식이 있다면 자체적으로 설치해도 되겠다. 데이터베이스는 MySQL또는 MariaDB를 서버단 코드는 PHP 7.0 이상을 사용한다.
 
 ### MySQL, MariaDB
+ - MAMP, Autoset등을 사용하면 MySQL이 자동으로 설치된다.
+ - 두개의 데이터베이스를 생성한다.
+`Create database 'test';`
 ### 설치
